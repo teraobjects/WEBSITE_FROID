@@ -1,0 +1,206 @@
+[
+    {
+      "id": 1,
+      "name": "Premium Wireless Headphones",
+      "category": "Premium",
+      "description": "Experience crystal-clear audio with our premium wireless headphones featuring active noise cancellation and 30-hour battery life.",
+      "price": 299.99,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=400&fit=crop",
+      "badge": "New",
+      "features": [
+        "Active Noise Cancellation",
+        "30-hour battery life",
+        "Premium sound quality",
+        "Comfortable over-ear design",
+        "Bluetooth 5.0"
+      ],
+      "tags": ["premium", "new", "audio"]
+    },
+    {
+      "id": 2,
+      "name": "Smart Watch Pro",
+      "category": "Premium",
+      "description": "Stay connected and track your fitness with our advanced smartwatch featuring health monitoring and GPS.",
+      "price": 399.99,
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=400&fit=crop",
+      "badge": "Bestseller",
+      "features": [
+        "Health monitoring",
+        "GPS tracking",
+        "Water resistant",
+        "5-day battery life",
+        "Smart notifications"
+      ],
+      "tags": ["premium", "wearable", "fitness"]
+    },
+    {
+      "id": 3,
+      "name": "Wireless Earbuds",
+      "category": "Standard",
+      "description": "Compact and powerful wireless earbuds with excellent sound quality and comfortable fit for all-day wear.",
+      "price": 129.99,
+      "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&h=400&fit=crop",
+      "badge": "New",
+      "features": [
+        "12-hour battery",
+        "Quick charge",
+        "IPX5 water resistant",
+        "Touch controls",
+        "Clear call quality"
+      ],
+      "tags": ["standard", "new", "audio"]
+    },
+    {
+      "id": 4,
+      "name": "Portable Power Bank",
+      "category": "Standard",
+      "description": "Never run out of battery with our high-capacity portable power bank. Fast charging for all your devices.",
+      "price": 49.99,
+      "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c8?w=600&h=400&fit=crop",
+      "badge": null,
+      "features": [
+        "20000mAh capacity",
+        "Fast charging",
+        "Multiple ports",
+        "LED indicator",
+        "Compact design"
+      ],
+      "tags": ["standard", "accessories"]
+    },
+    {
+      "id": 5,
+      "name": "4K Ultra HD Monitor",
+      "category": "Premium",
+      "description": "Stunning 4K display with HDR support, perfect for professionals and content creators.",
+      "price": 599.99,
+      "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=600&h=400&fit=crop",
+      "badge": "Bestseller",
+      "features": [
+        "4K UHD resolution",
+        "HDR support",
+        "Wide color gamut",
+        "Multiple connectivity options",
+        "Ergonomic stand"
+      ],
+      "tags": ["premium", "display", "professional"]
+    },
+    {
+      "id": 6,
+      "name": "Mechanical Keyboard",
+      "category": "Standard",
+      "description": "Premium mechanical keyboard with RGB backlighting and customizable keys for the ultimate typing experience.",
+      "price": 149.99,
+      "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&h=400&fit=crop",
+      "badge": "New",
+      "features": [
+        "Mechanical switches",
+        "RGB backlighting",
+        "Programmable keys",
+        "Durable construction",
+        "Ergonomic design"
+      ],
+      "tags": ["standard", "new", "peripherals"]
+    },
+    {
+      "id": 7,
+      "name": "Wireless Mouse",
+      "category": "Standard",
+      "description": "Ergonomic wireless mouse with precision tracking and long battery life.",
+      "price": 39.99,
+      "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=600&h=400&fit=crop",
+      "badge": null,
+      "features": [
+        "Precision tracking",
+        "Ergonomic design",
+        "Long battery life",
+        "Multi-device support",
+        "Smooth scrolling"
+      ],
+      "tags": ["standard", "peripherals"]
+    },
+    {
+      "id": 8,
+      "name": "USB-C Hub",
+      "category": "Standard",
+      "description": "Expand your connectivity with this versatile USB-C hub featuring multiple ports.",
+      "price": 59.99,
+      "image": "https://images.unsplash.com/photo-1587825141503-5c8c0c8b0b5e?w=600&h=400&fit=crop",
+      "badge": null,
+      "features": [
+        "Multiple USB ports",
+        "HDMI output",
+        "SD card reader",
+        "Power delivery",
+        "Compact design"
+      ],
+      "tags": ["standard", "accessories"]
+    },
+    {
+      "id": 9,
+      "name": "Gaming Chair Elite",
+      "category": "Premium",
+      "description": "Comfortable gaming chair with ergonomic design, adjustable features, and premium materials.",
+      "price": 449.99,
+      "image": "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=600&h=400&fit=crop",
+      "badge": "Bestseller",
+      "features": [
+        "Ergonomic design",
+        "Adjustable height",
+        "Lumbar support",
+        "Premium materials",
+        "360-degree rotation"
+      ],
+      "tags": ["premium", "furniture", "gaming"]
+    },
+    {
+      "id": 10,
+      "name": "Webcam HD",
+      "category": "Standard",
+      "description": "Crystal-clear HD webcam perfect for video calls, streaming, and content creation.",
+      "price": 79.99,
+      "image": "https://images.unsplash.com/photo-1587825141503-5c8c0c8b0b5e?w=600&h=400&fit=crop",
+      "badge": "New",
+      "features": [
+        "1080p HD video",
+        "Auto-focus",
+        "Built-in microphone",
+        "Privacy shutter",
+        "Universal compatibility"
+      ],
+      "tags": ["standard", "new", "video"]
+    },
+    {
+      "id": 11,
+      "name": "Standing Desk",
+      "category": "Premium",
+      "description": "Electric standing desk with memory presets and smooth height adjustment for a healthier workspace.",
+      "price": 699.99,
+      "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&h=400&fit=crop",
+      "badge": null,
+      "features": [
+        "Electric height adjustment",
+        "Memory presets",
+        "Sturdy construction",
+        "Spacious desktop",
+        "Cable management"
+      ],
+      "tags": ["premium", "furniture", "office"]
+    },
+    {
+      "id": 12,
+      "name": "LED Desk Lamp",
+      "category": "Standard",
+      "description": "Modern LED desk lamp with adjustable brightness and color temperature for optimal lighting.",
+      "price": 34.99,
+      "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600&h=400&fit=crop",
+      "badge": null,
+      "features": [
+        "Adjustable brightness",
+        "Color temperature control",
+        "USB charging port",
+        "Touch controls",
+        "Modern design"
+      ],
+      "tags": ["standard", "lighting", "accessories"]
+    }
+]

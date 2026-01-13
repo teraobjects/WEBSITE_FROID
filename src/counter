@@ -1,0 +1,40 @@
+Stats.jsx
+import CountUp from "react-countup";
+
+export default function Stats() {
+  return (
+    <div className="bg-white py-24">
+      <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+
+        <div>
+          <h2 className="text-4xl font-bold text-blue-600">
+            <CountUp end={12000} duration={3} />+
+          </h2>
+          <p className="text-gray-500 mt-2">Service Requests</p>
+        </div>
+
+        <div>
+          <h2 className="text-4xl font-bold text-blue-600">
+            <CountUp end={450} duration={3} />+
+          </h2>
+          <p className="text-gray-500 mt-2">Companies</p>
+        </div>
+
+        <div>
+          <h2 className="text-4xl font-bold text-blue-600">
+            <CountUp end={99.9} decimals={1} duration={3} />%
+          </h2>
+          <p className="text-gray-500 mt-2">Uptime</p>
+        </div>
+
+        <div>
+          <h2 className="text-4xl font-bold text-blue-600">
+            <CountUp end={24} duration={3} />/7
+          </h2>
+          <p className="text-gray-500 mt-2">AI Support</p>
+        </div>
+
+      </div>
+    </div>
+  );
+}

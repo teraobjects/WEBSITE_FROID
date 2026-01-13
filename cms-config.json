@@ -1,0 +1,47 @@
+{
+  "cms": {
+    "enabled": false,
+    "provider": "contentful",
+    "endpoints": {
+      "products": "/api/products",
+      "content": "/api/content",
+      "media": "/api/media"
+    },
+    "cache": {
+      "enabled": true,
+      "duration": 3600
+    },
+    "fields": {
+      "product": {
+        "id": "sys.id",
+        "name": "fields.name",
+        "category": "fields.category",
+        "description": "fields.description",
+        "price": "fields.price",
+        "image": "fields.image.fields.file.url",
+        "badge": "fields.badge",
+        "features": "fields.features",
+        "tags": "fields.tags"
+      }
+    },
+    "providers": {
+    "contentful": {
+      "spaceId": "YOUR_SPACE_ID",
+      "accessToken": "YOUR_ACCESS_TOKEN",
+      "environment": "master"
+    },
+    "strapi": {
+      "url": "https://your-strapi-instance.com",
+      "apiKey": "YOUR_API_KEY"
+    },
+    "sanity": {
+      "projectId": "YOUR_PROJECT_ID",
+      "dataset": "production",
+      "apiVersion": "2024-01-01"
+    },
+    "prismic": {
+      "repository": "YOUR_REPOSITORY",
+      "accessToken": "YOUR_ACCESS_TOKEN"
+    }
+  }
+}
